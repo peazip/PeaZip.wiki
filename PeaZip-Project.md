@@ -13,12 +13,12 @@ Create and convert 7Z, ARC, BZ2, GZ, *PAQ, PEA, QUAD/BALZ, TAR, UPX, WIM, XZ, an
 Features of PeaZip includes extract, create and convert multiple archives at once, create self-extracting archives, split/join files, strong encryption with two factor authentication, encrypted password manager, secure deletion, find duplicate files, calculate hashes, export job definition as scripts.
 
 ## Resources
-# Downloads
+### Downloads
 http://peazip.sourceforge.net
 http://www.peazip.org
-# Resources for translators
+### Resources for translators
 http://code.google.com/p/peazip-translations/
-# Support
+### Support
 http://peazip.sourceforge.net/peazip-help.html
-# Torrent downloads
+### Torrent downloads
 http://www.mininova.org/user/gtani
