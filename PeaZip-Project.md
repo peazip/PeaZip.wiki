@@ -15,11 +15,13 @@ Features of PeaZip includes extract, create and convert multiple archives at onc
 ## Resources
 ### Downloads
 http://peazip.sourceforge.net | http://www.peazip.org
-### Resources for translators
-http://code.google.com/p/peazip-translations/
 ### Support
 http://peazip.sourceforge.net/peazip-help.html
+### FAQ
+http://peazip.sourceforge.net/peazip-help-FAQ.html
+### Screenshots
+http://peazip.sourceforge.net/screenshots-peazip-1.html
 ### Bug tracker
-http://code.google.com/p/peazip/issues/list
-### Torrent downloads
-http://www.mininova.org/user/gtani
+https://sourceforge.net/p/peazip/tickets/
+### Resources for translators
+https://sourceforge.net/projects/peazip/files/Translations/
