@@ -7,7 +7,7 @@ Binary packages are available either in portable and installable form for Window
 PeaZip is desktop agnostic (does not rely on specific desktop environment) and can work on mainstream desktop environments (e.g. Gnome, KDE,...) without requiring separate packages.
 
 ## Supported file formats
-Open, test and decompress over 150 archive formats and variants, including ACE, CAB, ISO, RAR, ZIPX files and more...
+Open, test and decompress 150+ archive formats and variants, including ACE, CAB, ISO, RAR, ZIPX...
 Compress to (and convert to) 7Z, BALZ/QUAD, BZ2, GZ, FreeARC, *PAQ, PEA, TAR, WIM, XZ, and ZIP files.
 
 ## Features
@@ -18,15 +18,15 @@ Unpack and re-compress (optimized archive conversion) any read-supported format 
 Create self-extracting 7Z or ARC archives, and multi volume spanned files.
 
 ## Resources
-### Downloads
+### Download PeaZip packages
 http://peazip.sourceforge.net | http://www.peazip.org
-### Support & Tutorial
+### Download AddOns (UnAce, Additional Formats support plugin)
+http://peazip.sourceforge.net/peazip-add-ons.html
+### Get Support & Tutorial
 http://peazip.sourceforge.net/peazip-help.html
-### FAQ & How To
+### Read FAQ & How To
 http://peazip.sourceforge.net/peazip-help-FAQ.html
+### Compression and extraction benchmarks
+http://peazip.sourceforge.net/peazip-compression-benchmark.html
 ### Screenshots
 http://peazip.sourceforge.net/screenshots-peazip-1.html
-### Bug tracker
-https://sourceforge.net/p/peazip/tickets/
-### Resources for translators
-https://sourceforge.net/projects/peazip/files/Translations/
