@@ -1,23 +1,28 @@
-PeaZip is a cross platform file and archive manager utility that provides an unified portable GUI for many free, Open Source technologies like 7-Zip, FreeArc, PAQ, UPX.
+# PeaZip free Rar opener and Zip software
+PeaZip, multi-platform portable file browser and archive manager utility, is meant to deploy a single graphic user interface for multiple Open Source data compression technologies (7-Zip, FreeArc, UPX, ZPAQ), to provide an unified user experience for many file-management tasks on multiple devices and systems.
 
 ## Development
-PeaZip is developed using [Lazarus/FreePascal](http://www.lazarus.freepascal.org/) IDE, and was successfully compiled on Windows, Linux and BSD systems, for i386 and x86_64 architecture.
-Binary packages are available either in portable and installable form for Windows (9x, ReactOS, 2K, XP, Vista, 7, 8), Linux, and BSD.
-PeaZip is desktop neutral and does not rely on specific desktop environment.
+PeaZip is developed using [Lazarus/FreePascal](http://www.lazarus.freepascal.org/) IDE, and was successfully compiled on Windows, Linux and BSD systems, for i386, x86_64 and ARM architectures.
+Binary packages are available either in portable and installable form for Windows (9x, ReactOS, 2K, XP, Vista, 7, 8/8.1, 10), Linux, and BSD.
+PeaZip is desktop agnostic (does not rely on specific desktop environment) and can work on mainstream desktop environments (e.g. Gnome, KDE,...) without requiring separate packages.
 
 ## Supported file formats
-Open, test and extract over 150 archive types: ACE, ARJ, CAB, DMG, ISO, LHA, RAR, UDF, ZIPX files and more file formats...
-Create and convert 7Z, ARC, BZ2, GZ, *PAQ, PEA, QUAD/BALZ, TAR, UPX, WIM, XZ, and ZIP files.
+Open, test and decompress over 150 archive formats and variants, including ACE, CAB, ISO, RAR, ZIPX files and more...
+Compress to (and convert to) 7Z, BALZ/QUAD, BZ2, GZ, FreeARC, *PAQ, PEA, TAR, WIM, XZ, and ZIP files.
 
 ## Features
-Features of PeaZip includes extract, create and convert multiple archives at once, create self-extracting archives, split/join files, strong encryption with two factor authentication, encrypted password manager, secure deletion, find duplicate files, calculate hashes, export job definition as scripts.
+Browse and search archives, read and write to encrypted files.
+Compress data, optionally with password protection, add content to (or delete from) existing archives.
+Extract entire archives or selective content extraction.
+Unpack and re-compress (optimized archive conversion) any read-supported format to any write-supported format.
+Create self-extracting 7Z or ARC archives, and multi volume spanned files.
 
 ## Resources
 ### Downloads
 http://peazip.sourceforge.net | http://www.peazip.org
-### Support
+### Support & Tutorial
 http://peazip.sourceforge.net/peazip-help.html
-### FAQ
+### FAQ & How To
 http://peazip.sourceforge.net/peazip-help-FAQ.html
 ### Screenshots
 http://peazip.sourceforge.net/screenshots-peazip-1.html
