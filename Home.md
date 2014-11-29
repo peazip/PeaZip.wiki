@@ -1,4 +1,4 @@
-# PeaZip free Rar opener and Zip software
+# PeaZip free archiver
 PeaZip, multi-platform portable file browser and archive manager utility, is meant to deploy a single graphic user interface for multiple Open Source data compression technologies (7-Zip, FreeArc, UPX, ZPAQ), to provide an unified user experience for many file-management tasks on multiple devices and systems.
 
 ## Development
