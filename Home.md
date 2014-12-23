@@ -1,5 +1,5 @@
-# PeaZip free archiver
-PeaZip, multi-platform portable file browser and archive manager utility, is meant to deploy a single graphic user interface for multiple Open Source data compression technologies (7-Zip, FreeArc, UPX, ZPAQ), to provide an unified user experience for many file-management tasks on multiple devices and systems.
+# PeaZip free Zip software, free Rar file extractor
+PeaZip, multi-platform portable file browser and archive manager utility, is meant to deploy a single graphic user interface for multiple Open Source data compression technologies (7-Zip, FreeArc, UPX, ZPAQ), to provide an unified user experience for many file-management tasks on multiple devices and systems, as free alternative to traditional Zip file utilities as WinZip and WinRar.
 
 ## Development
 PeaZip is developed using [Lazarus/FreePascal](http://www.lazarus.freepascal.org/) IDE, and was successfully compiled on Windows, Linux and BSD systems, for i386, x86_64 and ARM architectures.
@@ -8,7 +8,7 @@ PeaZip is desktop agnostic (does not rely on specific desktop environment) and c
 
 ## Supported file formats
 Open, test and decompress 150+ archive formats and variants, including ACE, CAB, ISO, RAR, ZIPX...
-Compress to (and convert to) 7Z, BALZ/QUAD, BZ2, GZ, FreeARC, *PAQ, PEA, TAR, WIM, XZ, and ZIP files.
+Compress (and convert to) 7Z, BALZ/QUAD, BZ2, GZ, FreeARC, *PAQ, PEA, TAR, WIM, XZ, and ZIP files.
 
 ## Features
 Browse and search archives, read and write to encrypted files.
