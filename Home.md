@@ -25,7 +25,7 @@ http://peazip.sourceforge.net/peazip-add-ons.html
 ### Get Support & Tutorial
 http://peazip.sourceforge.net/peazip-help.html
 ### Read FAQ & How To
-http://peazip.sourceforge.net/peazip-help-FAQ.html
+http://peazip.sourceforge.net/peazip-help-faq.html
 ### Compression and extraction benchmarks
 http://peazip.sourceforge.net/peazip-compression-benchmark.html
 ### Screenshots
