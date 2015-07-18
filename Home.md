@@ -18,15 +18,15 @@ Unpack and re-compress (optimized archive conversion) any read-supported format 
 Create self-extracting 7Z or ARC archives, and multi volume spanned files.
 
 ## Resources
-### Download PeaZip packages
-http://peazip.sourceforge.net | http://www.peazip.org
-### Download AddOns (UnAce, Additional Formats support plugin)
-http://peazip.sourceforge.net/peazip-add-ons.html
-### Get Support & Tutorial
-http://peazip.sourceforge.net/peazip-help.html
-### Read FAQ & How To
-http://peazip.sourceforge.net/peazip-help-faq.html
-### Compression and extraction benchmarks
-http://peazip.sourceforge.net/peazip-compression-benchmark.html
-### Screenshots
-http://peazip.sourceforge.net/screenshots-peazip-1.html
+### Download PeaZip packages for Windows, Linux, BSD
+http://www.peazip.org
+### Download AddOns: UnRar5, UnAce, Additional Formats plugin
+http://www.peazip.org/peazip-add-ons.html
+### Online Help: tutorial, how to get support
+http://www.peazip.org/peazip-help.html
+### FAQ: how to zip and unzip files, tar, unrar, encryption...
+http://www.peazip.org/peazip-help-faq.html
+### File compression benchmarks: how PeaZip compares with WinRar and WinZip
+http://www.peazip.org/peazip-compression-benchmark.html
+### PeaZip screenshots
+http://www.peazip.org/screenshots-peazip-1.html
