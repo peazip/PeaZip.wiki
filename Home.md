@@ -1,8 +1,7 @@
 # PeaZip free Zip software, free Rar file extractor
 PeaZip, multi-platform portable file browser and archive manager utility, is meant to deploy a single graphic user interface for multiple Open Source data compression technologies (7-Zip, FreeArc, UPX, ZPAQ), to provide an unified user experience for many file-management tasks on multiple devices and systems, as free alternative to traditional Zip file utilities as WinZip and WinRar.
-### Download the latest release of PeaZip for Windows, MacOS, Linux and BSD from GitHub
-[here](https://github.com/peazip/PeaZip/releases/latest)
-### Unsure which file to download? Follow link for your OS from [here](https://peazip.github.io/)
+### Download the latest release of PeaZip for Windows, MacOS, Linux and BSD from GitHub [here](https://github.com/peazip/PeaZip/releases/latest)
+#### Unsure which file to download? Click on the page for your OS [here](https://peazip.github.io/)
 
 ## Development
 PeaZip is developed using [Lazarus/FreePascal](https://www.lazarus.freepascal.org/) IDE, and was successfully compiled on Windows, Linux and BSD systems, for i386, x86_64 and ARM architectures.
